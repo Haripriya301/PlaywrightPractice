@@ -1,0 +1,27 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^25.9.4"
+  },
+  "scripts": {
+    "handsonTest":"npx playwright test handson.spec.js",
+     "loginTest":"npx playwright test login.spec.ts",
+     "smoketest":"npx playwright test --grep \"@smoke\""
+  },
+  "name": "plywright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "playwright.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0",
+    "playwright-core": "^1.60.0",
+    "undici-types": "^7.24.6"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
